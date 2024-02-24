@@ -5,7 +5,7 @@
 iPhone 12 Pro:
 ![iphone12Pro1](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/e599bf45-f20b-4c6e-9324-83b249a2643f)
 ![iphone12Pro2](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/5cf0528c-5369-4004-ab50-9d45d4675e61)
-##ipad
+## ipad
 iPad Pro
 ![ipadPro1](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/cf7c9d8c-8346-4652-81e2-160d1749f0dd)
 ## explanation and details
