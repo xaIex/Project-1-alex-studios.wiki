@@ -1,4 +1,5 @@
 ## account.html validation
+Using regex java script to look for valid key words 
 ![validation1](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/fa7a1424-012b-422a-9fa5-d0c07d1556a2)
 
 ![validation2](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/fc572427-b685-429d-9991-83dc2e4a27ba)
@@ -7,6 +8,8 @@
 
 ## createAccount.html validation
 validating the important information such as zip code and phone number 
+for example the phone number must have at least 10 digits
+and for the zip code at least 5 digits OR 5 digits followed by 4 digits if the user wishes to enter it in that format 
 
 
 ![validation4](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/595641bc-c24c-4535-a0de-be96eafeab71)
