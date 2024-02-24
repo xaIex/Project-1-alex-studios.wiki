@@ -10,6 +10,12 @@ I used a button styling generator to help with styling my buttons. I also used a
 
 [4]“CSS Background Patterns by MagicPattern,” MagicPattern. https://www.magicpattern.design/tools/css-backgrounds
 
+[5]“www.acnestudios.com,” Acne Studios, 2019. https://www.acnestudios.com/us/en/home
+
+[6]“mnml - modern simplicity,” mnml. https://mnml.la/
+‌
+‌
+
 [5]“Transition CSS Generator,” Web Code Tools. https://webcode.tools/css-generator/transition (accessed Feb. 24, 2024).
 ‌
 ‌
