@@ -15,3 +15,14 @@ and for the zip code at least 5 digits OR 5 digits followed by 4 digits if the u
 ![validation4](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/595641bc-c24c-4535-a0de-be96eafeab71)
 
 ![validation5](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/57242319-a5f5-4d32-96e3-405240ea2cdb)
+
+## HTML validation
+### home.html
+![homeCheck](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/5abd2d01-6a76-4249-a4ec-6bc4572c4cd4)
+### createAccount.html 
+![createAcctCheck](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/19a4d85c-1a7b-4198-ac11-ef298a31121e)
+### account.html
+![accountCheck](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/667661ab-40e4-4e46-9ce9-a17422ca7310)
+### shop.html
+![shopCheck](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/1c1232d0-9958-4acc-80fa-b797407665d0)
+
