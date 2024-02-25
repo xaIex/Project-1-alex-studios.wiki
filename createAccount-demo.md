@@ -1,0 +1,1 @@
+I used screen capture but the alert does not show up in the recording, 
