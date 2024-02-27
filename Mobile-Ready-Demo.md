@@ -1,4 +1,4 @@
-##small window
+## small window
 ![smallwindow](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/23f6b07e-471b-4134-a819-2ddb9e568c1c)
 ![smallwindow2](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/08e7f3a8-9ffd-4ffb-9414-a4e8bd81bb71)
 ## iphone
