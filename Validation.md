@@ -25,4 +25,9 @@ and for the zip code at least 5 digits OR 5 digits followed by 4 digits if the u
 ![accountCheck](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/667661ab-40e4-4e46-9ce9-a17422ca7310)
 ### shop.html
 ![shopCheck](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/1c1232d0-9958-4acc-80fa-b797407665d0)
+### product1Page.html
+![product1PageCheck](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/00d355c7-5e86-4ed0-9311-8a33b6b63319)
+### styles.css
+![cssCheck](https://github.com/xaIex/Project-1-alex-studios/assets/141204055/8b617131-3e30-4ffe-926b-332a76a20b36)
+
 
