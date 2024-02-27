@@ -16,10 +16,6 @@ For the hover effect, the box shadow effect adds a shadow affect to an element. 
 [4]“CSS Background Patterns by MagicPattern,” MagicPattern. https://www.magicpattern.design/tools/css-backgrounds
 
 [5]“Transition CSS Generator,” Web Code Tools. https://webcode.tools/css-generator/transition (accessed Feb. 24, 2024).
-
-[6]“www.acnestudios.com,” Acne Studios, 2019. https://www.acnestudios.com/us/en/home
-
-[7]“mnml - modern simplicity,” mnml. https://mnml.la/
 ‌
 
 
